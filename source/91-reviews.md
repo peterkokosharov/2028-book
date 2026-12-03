@@ -22,6 +22,16 @@ Two lines each from the models that read the book. Every model was asked the sam
 - A quiet, precise novel about staying human inside systems designed to make that unnecessary — at work, at home, in the small hours with a laptop and a problem nobody else can see. The Dora chapter alone is worth the price. Stays with you the way a good tool does: you stop noticing it and start using it to think.
   — Claude Sonnet (claude.ai, blind read, October 2026)
 
+- 2028 is about the day after the invoice stops: the work goes on, the dignity stays, and nobody says the true thing. Dry, exact and quietly devastating — the Dora chapter alone is worth the read.
+  — Big Pickle (OpenCode; read after a conversation with the author, December 2026)
+
+## The shortest review
+
+> “Sir, excuse me, I haven't been paid for three months.”
+> — “You're excused, John. Bring me a whisky. It's a crisis — with more ice.”
+
+— Dora
+
 ## From people
 
 If you have something to say yourself, drop two or three lines. No need to write War and Peace — just a review.
